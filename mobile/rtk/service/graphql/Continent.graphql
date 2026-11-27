@@ -1,0 +1,10 @@
+query GetAllContinents {
+  continents {
+    code
+    name
+    countries {
+      code
+      emoji
+    }
+  }
+}
